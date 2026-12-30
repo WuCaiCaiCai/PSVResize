@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local tool config
+.claude/
+
+# Local media / output directories
+Music/
+PSV/
+psv_output/
+psv_music/
+
+# Bundled binaries
+ffmpeg.exe
+ffprobe.exe
